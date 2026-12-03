@@ -688,7 +688,7 @@ Qed.
 
 Corollary slice_subset_full s i :
             {subset &:s i <= s}.
-Proof. by rewrite -{2}(slice_uu s); apply/slice_subset/itv_lex1. Qed.
+Proof. by rewrite -{2}(slice_uu s); apply/slice_subset/lex1. Qed.
 
 (* slicing preserves uniqueness *)
 
